@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ujjwal Kumar Jha - Resume</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Charter', 'Georgia', serif;
+            line-height: 1.6;
+            color: #000;
+            background: #fff;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px 50px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 11pt;
+        }
+
+        .contact-info a {
+            color: #000;
+            text-decoration: none;
+        }
+
+        .contact-info i {
+            margin-right: 4px;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 18px;
+        }
+
+        .section-title {
+            font-size: 13pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 2px solid #000;
+            padding-bottom: 4px;
+            margin-bottom: 12px;
+        }
+
+        /* Education */
+        .education-item, .experience-item, .project-item {
+            margin-bottom: 12px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 2px;
+        }
+
+        .item-title {
+            font-weight: bold;
+        }
+
+        .item-date {
+            font-weight: bold;
+            font-size: 10.5pt;
+        }
+
+        .item-subtitle {
+            display: flex;
+            justify-content: space-between;
+            font-style: italic;
+            font-size: 10.5pt;
+            margin-bottom: 6px;
+        }
+
+        /* Skills */
+        .skills-section p {
+            margin-bottom: 6px;
+            font-size: 11pt;
+        }
+
+        .skills-section strong {
+            font-weight: bold;
+        }
+
+        /* Projects & Experience */
+        .project-header, .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 8px;
+        }
+
+        .project-title {
+            font-size: 11pt;
+        }
+
+        .project-title strong {
+            font-weight: bold;
+        }
+
+        .tech-stack {
+            font-size: 10.5pt;
+        }
+
+        .experience-tags {
+            font-size: 10.5pt;
+        }
+
+        /* Bullet Points */
+        ul {
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        li {
+            margin-bottom: 4px;
+            font-size: 10.5pt;
+        }
+
+        /* Achievements */
+        .achievements-list li, .certifications-list li {
+            margin-bottom: 6px;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+            }
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>UJJWAL KUMAR JHA</h1>
+            <div class="contact-info">
+                <span><i class="fas fa-phone"></i> +91-6304858620</span>
+                <span><i class="fas fa-envelope"></i> <a href="mailto:jhaujjwal1970@gmail.com">jhaujjwal1970@gmail.com</a></span>
+                <span><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/ujjwal-jha-382616245" target="_blank">linkedin.com/in/ujjwal-jha-382616245</a></span>
+                <span><i class="fab fa-github"></i> <a href="https://github.com/ujjwaljha77" target="_blank">github.com/ujjwaljha77</a></span>
+            </div>
+        </div>
+
+        <!-- Education -->
+        <section>
+            <h2 class="section-title">Education</h2>
+            <div class="education-item">
+                <div class="item-header">
+                    <span class="item-title">Bachelor of Technology in Computer Science and Engineering</span>
+                    <span class="item-date">Expected Jul 2026</span>
+                </div>
+                <div class="item-subtitle">
+                    <span>Lovely Professional University, Punjab, India</span>
+                    <span>CGPA: 7.13/10.0</span>
+                </div>
+            </div>
+            <div class="education-item">
+                <div class="item-header">
+                    <span class="item-title">Intermediate Education</span>
+                    <span class="item-date">Graduated 2021</span>
+                </div>
+                <div class="item-subtitle">
+                    <span>Narayana Junior College, Hyderabad, Telangana</span>
+                    <span>Percentage: 93.4%</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section class="skills-section">
+            <h2 class="section-title">Technical Skills</h2>
+            <p><strong>Languages:</strong> C, C++, Python, Java, JavaScript</p>
+            <p><strong>Technologies:</strong> React, Node.js, FastAPI, MySQL, MongoDB, Git, RESTful API, HTML, CSS</p>
+            <p><strong>Cloud & DevOps:</strong> AWS, Docker, Containerization, Version Control</p>
+            <p><strong>Data Analysis:</strong> Power BI, Excel, DAX, Power Query</p>
+        </section>
+
+        <!-- Projects -->
+        <section>
+            <h2 class="section-title">Projects</h2>
+            
+            <div class="project-item">
+                <div class="project-header">
+                    <div class="project-title">
+                        <strong>Pacman Game</strong> | <span class="tech-stack">React, JavaScript, CSS</span> | <a href="https://github.com/ujjwaljha77" target="_blank"><strong>GitHub</strong></a>
+                    </div>
+                    <span class="item-date">Jan 2025</span>
+                </div>
+                <ul>
+                    <li>Built classic <strong>Pacman remake</strong> using React with state management across <strong>8+ components</strong>, achieving <strong>60 FPS</strong> performance with <strong>30ms</strong> render time through optimized component architecture</li>
+                    <li>Programmed <strong>collision detection algorithms</strong> processing <strong>240+ position checks per second</strong> with React hooks reducing state update latency by <strong>40%</strong></li>
+                    <li>Crafted <strong>responsive interface</strong> with <strong>12+ CSS animations</strong> ensuring cross-browser compatibility across <strong>5 major browsers</strong> and <strong>3 device sizes</strong></li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <div class="project-title">
+                        <strong>Zepto Sales Dashboard</strong> | <span class="tech-stack">Power BI, DAX, Excel, Power Query</span> | <a href="https://github.com/ujjwaljha77" target="_blank"><strong>GitHub</strong></a>
+                    </div>
+                    <span class="item-date">Mar 2025</span>
+                </div>
+                <ul>
+                    <li>Integrated <strong>15 Excel files</strong> containing <strong>50,000+ rows</strong> using <strong>Power Query</strong> with ETL processes reducing data processing time by <strong>65%</strong></li>
+                    <li>Formulated <strong>8 advanced DAX measures</strong> including Total Revenue, Units Sold, and Average Discount analyzing <strong>$2.5M+</strong> in sales data for KPI tracking</li>
+                    <li>Constructed <strong>12 interactive visualizations</strong> with <strong>6 slicers</strong>, <strong>4 charts</strong>, and <strong>8 KPI cards</strong> improving insights accessibility by <strong>70%</strong> for <strong>25+ stakeholders</strong></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section>
+            <h2 class="section-title">Experience</h2>
+            
+            <div class="experience-item">
+                <div class="item-header">
+                    <span class="item-title">AI Training Specialist</span>
+                    <span class="item-date">Oct 2024 – Present</span>
+                </div>
+                <div class="item-subtitle">
+                    <span>Outlier (Remote)</span>
+                    <span class="experience-tags">AI/ML, NLP, Data Annotation</span>
+                </div>
+                <ul>
+                    <li>Refined <strong>Large Language Models</strong> by providing human feedback on <strong>500+ responses weekly</strong>, boosting AI accuracy by <strong>15%</strong> across <strong>3 domain categories</strong></li>
+                    <li>Assessed and ranked <strong>500+ AI-generated responses</strong> weekly ensuring <strong>95%</strong> alignment with domain standards through quality reviews reducing error rate by <strong>20%</strong></li>
+                    <li>Executed <strong>data annotation</strong> on <strong>2,000+ training samples</strong> applying best practices to optimize model performance achieving <strong>92%</strong> accuracy metrics</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="item-header">
+                    <span class="item-title">Student Placement Coordinator</span>
+                    <span class="item-date">Jan 2024 – Present</span>
+                </div>
+                <div class="item-subtitle">
+                    <span>Lovely Professional University</span>
+                    <span class="experience-tags">Leadership, Communication, Event Management</span>
+                </div>
+                <ul>
+                    <li>Managed <strong>15+ placement drives</strong> for <strong>1,000+ students</strong> streamlining communication with <strong>50+ recruiters</strong> and achieving <strong>40%</strong> placement rate</li>
+                    <li>Facilitated <strong>20+ recruitment events</strong> improving placement efficiency by <strong>35%</strong> through systematic coordination of <strong>200+ interviews</strong> across <strong>8 departments</strong></li>
+                    <li>Presented <strong>12 Placement-Talk sessions</strong> reaching <strong>500+ students</strong> enhancing career readiness scores by <strong>25%</strong> through effective communication</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section>
+            <h2 class="section-title">Achievements</h2>
+            <ul class="achievements-list">
+                <li><strong>LeetCode Rating: 1623</strong> – Solved <strong>200+ algorithmic problems</strong> across <strong>15+ topics</strong> including arrays, trees, and graphs with <strong>85%</strong> acceptance rate</li>
+                <li><strong>HackerRank 5-Star Badge in C++</strong> – Achieved top <strong>5%</strong> ranking solving <strong>100+ challenges</strong> in C++ with <strong>90%</strong> success rate</li>
+                <li><strong>Hackathon Participation</strong> – Competed in <strong>5+ CS hackathons</strong> at LPU developing <strong>3 innovative solutions</strong> in AI/ML and full-stack domains</li>
+            </ul>
+        </section>
+
+        <!-- Certifications -->
+        <section>
+            <h2 class="section-title">Certifications</h2>
+            <ul class="certifications-list">
+                <li><strong>Gen AI For Everyone</strong> – Fractal Analytics (Feb 2025) | Finished <strong>12-hour course</strong> on Generative AI and LLM applications</li>
+                <li><strong>Programming in C++</strong> – Codio (Nov 2024) | Concluded <strong>40+ hands-on labs</strong> in advanced C++ programming concepts</li>
+                <li><strong>Software Engineering Specialization</strong> – Coursera (Aug 2024) | Fulfilled <strong>5-course series</strong> on development lifecycle</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
